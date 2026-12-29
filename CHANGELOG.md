@@ -1,0 +1,117 @@
+# What's new · Was ist neu · Ce e nou
+
+## 0.9.1 beta (25.12.2026)
+
+### English
+
+**New**
+- **Widget presets.** Save as many sets of values as you like and switch them from Metrics, the widget menu or the tray menu. Five come ready-made: Gaming, Temperatures, Power and cost, Stutters, Minimal.
+- **Answers to recommendations.** “I know, ignore it until it comes back”, “Ignore for good” or “I fixed it, check again”. They are the same on Home, in System and in AI analysis.
+- **The Archive.** Everything you ignore, fix or remove goes there and can be brought back.
+- **Better game detection.** The real name instead of the technical one, a question when a program is unclear, renaming from the report, and “Not a game, ignore it from now on”.
+- **The AI analysis asks for what it is missing** and says whether a cause is proven or only likely. Everything that sends a request to the AI carries the same three-star symbol, and while it works you see the step and can stop it. If the server is overloaded, it says so and tries once more on its own.
+- **RAM per program** in game reports.
+- **A tour on first start**, with “Skip all”. You can replay it from Settings.
+- **Six new themes**: Obsidian, Aurora, Copper, Rose, Mint and Paper. Also: tables as lines or cards, a Minimal mode, the text color, and larger charts in a maximized window.
+- **Animations and transitions**, with a switch in Settings. They stop on their own while you play and when Windows animations are off.
+- **The "Donate" button**, at the top next to the app name and in Settings. Donations are voluntary and unlock nothing.
+
+**Lighter**
+- With the window open it uses less memory: 170-190 MB instead of about 230 MB on Home, and about 200 MB after opening every page. In the background it is about the same as before.
+
+**Fixed**
+- The app could close with an error right as it was exiting.
+- With a full disk or a busy file, minutes of history were lost. They now wait and are written later.
+- After a power cut, an empty history file could stop that day's chart.
+- A sensor recording left running now stops before it fills the disk.
+- The table for Excel opens correctly in English Windows too.
+- Two programs with the same name, such as a game and its launcher, are no longer mixed up.
+
+**AMD and Intel graphics cards, Intel processors**
+- “What limits the FPS” no longer blames the processor or an FPS limit when the card's load is missing. It says it cannot tell and what to start.
+- Intel Arc laptop cards (A350M-A770M) are now part of the total. Graphics built into the processor are no longer counted twice and no longer trigger “Video memory filled up”.
+- On Intel Arc the power of the whole card is read, not just the chip.
+- Tips use the right names: FSR, XeSS, FreeSync, AMD Software, Intel Graphics Software, XMP.
+- An updated AMD or Intel driver shows up in the Timeline. After a card swap, the old one is no longer shown.
+- When Windows does not report the processor's power either, desktop Intel K processors are estimated by model.
+
+**Without LibreHardwareMonitor**
+- You see more than before, read directly from Windows: processor power, if Windows reports it, SSD activity and speed, the temperature and life of an NVMe SSD, and for AMD and Intel cards the load, the video memory and what limits the FPS. With LibreHardwareMonitor running, nothing changes.
+- A message on Home and in Metrics says what is still missing and how to start it. Every “—” explains itself when you hover over it.
+- If it stops while you play, Home no longer says the temperatures are below the limits, and the report shows how long the data was missing and that the total is lower than the real one.
+
+### Deutsch
+
+**Neu**
+- **Presets fürs Widget.** Speichere beliebig viele Sätze von Werten und wechsle sie unter Messwerte, im Widget-Menü oder neben der Uhr. Fünf sind schon fertig: Gaming, Temperaturen, Verbrauch und Kosten, Ruckler, Minimal.
+- **Antworten auf Empfehlungen.** „Kenne ich, ignorieren, bis es wieder auftritt“, „Ganz ignorieren“ oder „Behoben, bitte neu prüfen“. Sie sind auf Start, unter System und in der KI-Analyse gleich.
+- **Das Archiv.** Alles, was du ignorierst, behebst oder entfernst, landet dort und lässt sich zurückholen.
+- **Spiele werden besser erkannt.** Der echte Name statt des technischen, eine Frage bei unklaren Programmen, Umbenennen im Bericht und „Kein Spiel, künftig ignorieren“.
+- **Die KI-Analyse fragt selbst nach, was ihr fehlt**, und sagt, ob eine Ursache belegt oder nur wahrscheinlich ist. Alles, was eine Anfrage an die KI sendet, trägt dasselbe Symbol mit drei Sternen. Während sie arbeitet, siehst du den Schritt und kannst abbrechen. Ist der Server überlastet, sagt sie das und versucht es einmal von selbst erneut.
+- **RAM pro Programm** in den Spielberichten.
+- **Eine Tour beim ersten Öffnen**, mit „Alles überspringen“. In den Einstellungen lässt sie sich wiederholen.
+- **Sechs neue Designs**: Obsidian, Aurora, Kupfer, Rose, Minze und Papier. Dazu Tabellen als Linien oder Karten, ein Minimalmodus, die Textfarbe und größere Diagramme im maximierten Fenster.
+- **Animationen und Übergänge**, mit einem Schalter in den Einstellungen. Sie pausieren von selbst, während du spielst und wenn Windows-Animationen aus sind.
+- **Der Knopf „Spenden“**, oben neben dem App-Namen und in den Einstellungen. Spenden sind freiwillig und schalten nichts frei.
+
+**Sparsamer**
+- Bei offenem Fenster braucht sie weniger Speicher: 170-190 MB statt rund 230 MB auf der Startseite und rund 200 MB, nachdem alle Seiten geöffnet wurden. Im Hintergrund ist es etwa gleich geblieben.
+
+**Behoben**
+- Die App konnte genau beim Beenden mit einem Fehler schließen.
+- Bei voller Festplatte oder belegter Datei gingen Minuten im Verlauf verloren. Jetzt warten sie und werden später geschrieben.
+- Nach einem Stromausfall konnte eine leere Verlaufsdatei das Diagramm des Tages stoppen.
+- Eine vergessene Sensoraufzeichnung stoppt jetzt, bevor sie die Festplatte füllt.
+- Die Tabelle für Excel öffnet sich auch in englischem Windows richtig.
+- Zwei Programme mit gleichem Namen, etwa ein Spiel und sein Launcher, werden nicht mehr vermischt.
+
+**Grafikkarten von AMD und Intel, Intel-Prozessoren**
+- „Was die FPS begrenzt“ gibt nicht mehr dem Prozessor oder einem FPS-Limit die Schuld, wenn die Auslastung der Karte fehlt. Die App sagt, dass sie es nicht feststellen kann, und was du starten musst.
+- Intel-Arc-Karten in Laptops (A350M-A770M) zählen jetzt zur Summe. Grafik im Prozessor wird nicht mehr doppelt gezählt und löst nicht mehr den Hinweis auf vollen Videospeicher aus.
+- Bei Intel Arc wird der Verbrauch der ganzen Karte gelesen, nicht nur der des Chips.
+- Die Tipps nennen die passenden Namen: FSR, XeSS, FreeSync, AMD Software, Intel Graphics Software, XMP.
+- Ein aktualisierter Treiber von AMD oder Intel erscheint in der Zeitachse. Nach einem Kartenwechsel wird die alte Karte nicht mehr angezeigt.
+- Wenn auch Windows den Prozessorverbrauch nicht meldet, wird er bei Intel-K-Prozessoren für Desktops nach Modell geschätzt.
+
+**Ohne LibreHardwareMonitor**
+- Du siehst mehr als vorher, direkt aus Windows: den Prozessorverbrauch, wenn Windows ihn meldet, Aktivität und Tempo der SSD, Temperatur und Lebensdauer einer NVMe-SSD und bei Karten von AMD und Intel die Auslastung, den Videospeicher und was die FPS begrenzt. Mit laufendem LibreHardwareMonitor ändert sich nichts.
+- Eine Meldung auf der Startseite und unter Messwerte sagt, was noch fehlt und wie du es startest. Jedes „—“ erklärt sich, wenn du mit der Maus darauf zeigst.
+- Wenn es während des Spiels beendet wird, sagt die Startseite nicht mehr, dass die Temperaturen unter den Limits sind. Der Bericht zeigt, wie lange die Daten fehlten und dass die Summe niedriger ist als in Wirklichkeit.
+
+### Română
+
+**Nou**
+- **Preseturi pentru widget.** Salvezi oricâte seturi de parametri și le schimbi din Parametri, din meniul widgetului sau de lângă ceas. Vin cinci gata făcute: Gaming, Temperaturi, Consum și cost, Sacadări, Minimal.
+- **Bife la recomandări.** „O știu, ignor-o până reapare”, „Ignoră de tot” sau „Am rezolvat-o, verifică din nou”. Sunt aceleași pe Acasă, în Sistem și în Analiză AI.
+- **Arhiva.** Tot ce ignori, rezolvi sau scoți ajunge aici și se poate readuce.
+- **Jocuri recunoscute mai bine.** Numele adevărat în locul celui tehnic, întrebare la programele nesigure, redenumire din raport și „Nu e joc, ignoră-l pe viitor”.
+- **Analiza AI cere singură ce îi lipsește** și spune dacă o cauză e dovedită sau doar probabilă. Tot ce trimite o cerere la AI are același simbol cu trei stele, iar cât lucrează vezi etapa și poți opri. Dacă serverul e supraîncărcat, o spune clar și mai încearcă o dată singură.
+- **RAM-ul pe programe**, în rapoartele de joc.
+- **Tur la prima deschidere**, cu „Sari peste tot”. Se reia din Setări.
+- **Șase teme noi**: Obsidian, Auroră, Cupru, Trandafir, Mentă și Hârtie. În plus: tabele cu linii sau carduri, modul Minimalist, culoarea textului și grafice mai mari în fereastra maximizată.
+- **Animații și tranziții**, cu un comutator în Setări. Se opresc singure cât joci și când Windows are animațiile oprite.
+- **Butonul „Donează”**, sus, lângă numele aplicației, și în Setări. Donația e voluntară și nu deblochează nimic.
+
+**Mai ușoară**
+- Cu fereastra deschisă, folosește mai puțină memorie: 170-190 MB în loc de cam 230 MB pe Acasă și cam 200 MB după ce deschizi toate paginile. În fundal e cam la fel ca înainte.
+
+**Reparat**
+- Aplicația se putea închide cu o eroare exact la ieșire.
+- Dacă discul era plin sau fișierul ocupat, minutele de istoric se pierdeau. Acum așteaptă și se scriu mai târziu.
+- După o pană de curent, un fișier de istoric gol putea opri graficul zilei.
+- O înregistrare de senzori uitată pornită se oprește înainte să umple discul.
+- Tabelul pentru Excel se deschide corect și în Windows în engleză.
+- Două programe cu același nume, cum sunt jocul și lansatorul lui, nu se mai amestecă.
+
+**Plăci video AMD și Intel, procesoare Intel**
+- „Ce limitează FPS-ul” nu mai dă vina pe procesor sau pe o limită de FPS când utilizarea plăcii lipsește. Spune că nu știe și ce să pornești.
+- Plăcile de laptop Intel Arc (A350M-A770M) intră în total, iar grafica din procesor nu mai e numărată de două ori și nu mai dă alarma „Memoria video s-a umplut”.
+- La Intel Arc se citește consumul întregii plăci, nu doar al cipului.
+- Sfaturile folosesc numele potrivite: FSR, XeSS, FreeSync, AMD Software, Intel Graphics Software, XMP.
+- Un driver AMD sau Intel actualizat apare în Cronologie. După o schimbare de placă, cea veche nu mai apare.
+- Când nici Windows nu dă consumul procesorului, la modelele Intel K de desktop se estimează după model.
+
+**Fără LibreHardwareMonitor**
+- Vezi mai mult decât înainte, citit direct din Windows: consumul procesorului, dacă Windows îl dă, activitatea și viteza SSD-ului, temperatura și viața celui NVMe, iar la plăcile AMD și Intel utilizarea, memoria video și ce limitează FPS-ul. Cu LibreHardwareMonitor pornit nu se schimbă nimic.
+- Un mesaj pe Acasă și în Parametri spune ce mai lipsește și cum îl pornești. Fiecare „—” își explică motivul când pui mouse-ul pe el.
+- Dacă se oprește cât joci, Acasă nu mai spune că temperaturile sunt sub limite, iar raportul arată cât timp au lipsit datele și că totalul e mai mic decât cel real.
