@@ -1,5 +1,46 @@
 # What's new · Was ist neu · Ce e nou
 
+## 0.9.2 beta (31.12.2026)
+
+### English
+
+**Fixed**
+- **The widget stays where you put it.** On a second monitor with different scaling it moved a little at every start, and a slow start could lose its position. If its monitor is missing at startup, it waits on the main one and the chosen position is remembered.
+- **Price, power supply, motherboard, monitors and budget save by themselves** when you leave the field. Before, they were lost without “Save”, and one wrong value blocked them all. Now the message appears below its own field. A price typed right before switching currency is kept correctly.
+- **The low space warning depends on the drive.** The text differs for SSDs and hard drives, and Windows is mentioned only for its own drive. On file drives of 900 GB or more it appears below 5% free, not below 10%. A nearly full drive no longer shows up twice.
+
+**New**
+- Power meter calibration asks for two readings, at idle and in a game, and explains why it rejects one.
+- **A Back button** when a button in the app takes you to another page. The mouse back button and Alt+Left work too.
+- “About PulsWatt” says where your data is and how to uninstall, and opens the data folder.
+- After an update, a notification and a card on Home briefly say what's new.
+
+### Deutsch
+
+**Behoben**
+- **Das Widget bleibt, wo du es hinlegst.** Auf einem zweiten Monitor mit anderer Skalierung verrutschte es bei jedem Start ein wenig, und bei einem langsamen Start konnte es seine Position verlieren. Fehlt sein Monitor beim Start, wartet es auf dem Hauptmonitor, und die gewählte Position bleibt gemerkt.
+- **Preis, Netzteil, Mainboard, Monitore und Budget werden von selbst gespeichert**, wenn du das Feld verlässt. Vorher gingen sie ohne „Speichern“ verloren, und ein falscher Wert blockierte alle. Jetzt steht die Meldung direkt unter dem Feld. Ein Preis, den du direkt vor dem Währungswechsel eingibst, bleibt richtig erhalten.
+- **Die Warnung bei wenig Speicherplatz richtet sich nach dem Laufwerk.** Der Text unterscheidet SSD und Festplatte, und Windows wird nur bei seinem eigenen Laufwerk erwähnt. Bei Datenlaufwerken ab 900 GB erscheint sie unter 5% frei, nicht unter 10%. Ein fast volles Laufwerk erscheint nicht mehr doppelt.
+
+**Neu**
+- Die Kalibrierung mit Messgerät verlangt zwei Messungen, im Leerlauf und im Spiel, und erklärt, warum sie eine ablehnt.
+- **Ein Zurück-Knopf**, wenn dich ein Knopf in der App auf eine andere Seite bringt. Auch die Zurück-Taste der Maus und Alt+Pfeil links funktionieren.
+- „Über PulsWatt“ sagt, wo deine Daten liegen und wie du deinstallierst, und öffnet den Datenordner.
+- Nach einem Update sagen eine Benachrichtigung und eine Karte auf der Startseite kurz, was neu ist.
+
+### Română
+
+**Reparat**
+- **Widgetul rămâne unde l-ai pus.** Pe un al doilea monitor cu altă scalare aluneca puțin la fiecare pornire, iar la o pornire lentă putea pierde locul. Dacă monitorul lui lipsește la pornire, stă provizoriu pe cel principal, iar locul ales rămâne ținut minte.
+- **Prețul, sursa, placa de bază, monitoarele și bugetul se salvează singure** când ieși din câmp. Înainte se pierdeau fără „Salvează”, iar o valoare greșită le bloca pe toate. Acum mesajul apare sub câmpul ei. Un preț scris chiar înainte să schimbi moneda se păstrează corect.
+- **Avertizarea de spațiu ține cont de disc.** Textul diferă la SSD și la hard disk, iar Windows e pomenit numai la discul lui. La discurile de fișiere de la 900 GB în sus apare sub 5% liber, nu sub 10%. Un disc aproape plin nu mai apare de două ori.
+
+**Nou**
+- Calibrarea cu wattmetru cere două citiri, în repaus și în joc, și explică de ce refuză una.
+- **Buton „Înapoi”**, când un buton din aplicație te duce pe altă pagină. Merg și butonul din spate al mouse-ului și Alt+săgeată stânga.
+- „Despre PulsWatt” spune unde stau datele, cum se dezinstalează și deschide folderul cu date.
+- După o actualizare, o notificare și un card pe Acasă spun pe scurt ce e nou.
+
 ## 0.9.1 beta (25.12.2026)
 
 ### English

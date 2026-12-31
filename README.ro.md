@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.de.md">Deutsch</a> · <b>Română</b></p>
 
-<p align="center"><a href="https://apps.microsoft.com/detail/9PFV5342G3XX"><img src="img/ro/descarca.svg" height="52" alt="Ia-l din Microsoft Store"></a> <a href="https://pulswatt.pages.dev/donate"><img src="img/ro/doneaza.svg" height="52" alt="Donează"></a><br><sub>Gratuit, semnat de Microsoft · Versiunea 0.9.1 beta</sub></p>
+<p align="center"><a href="https://apps.microsoft.com/detail/9PFV5342G3XX"><img src="img/ro/descarca.svg" height="52" alt="Ia-l din Microsoft Store"></a> <a href="https://pulswatt.pages.dev/donate"><img src="img/ro/doneaza.svg" height="52" alt="Donează"></a><br><sub>Gratuit, semnat de Microsoft · Versiunea 0.9.2 beta</sub></p>
 
 **Vezi cât consumă PC-ul, cât te costă și ce îl încetinește.** PulsWatt e o aplicație gratuită pentru Windows care pune la un loc consumul, costul curentului, temperaturile, performanța în jocuri, internetul și starea PC-ului, pe înțelesul tuturor.
 

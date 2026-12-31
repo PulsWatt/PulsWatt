@@ -2,7 +2,7 @@
 
 <p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="README.ro.md">Română</a></p>
 
-<p align="center"><a href="https://apps.microsoft.com/detail/9PFV5342G3XX"><img src="img/en/descarca.svg" height="52" alt="Get it from the Microsoft Store"></a> <a href="https://pulswatt.pages.dev/donate"><img src="img/en/doneaza.svg" height="52" alt="Donate"></a><br><sub>Free, signed by Microsoft · Version 0.9.1 beta</sub></p>
+<p align="center"><a href="https://apps.microsoft.com/detail/9PFV5342G3XX"><img src="img/en/descarca.svg" height="52" alt="Get it from the Microsoft Store"></a> <a href="https://pulswatt.pages.dev/donate"><img src="img/en/doneaza.svg" height="52" alt="Donate"></a><br><sub>Free, signed by Microsoft · Version 0.9.2 beta</sub></p>
 
 **See what your PC draws, what it costs, and what slows it down.** PulsWatt is a free Windows app that puts power, electricity cost, temperatures, game performance, internet and PC health in one place, in plain language.
 
