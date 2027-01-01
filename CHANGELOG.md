@@ -1,5 +1,49 @@
 # What's new · Was ist neu · Ce e nou
 
+## 0.9.3 beta (02.01.2027)
+
+### English
+
+**New**
+- **Updates from inside the app.** PulsWatt looks for new versions, tells you and installs them in one click. It can also install them by itself while nobody is at the PC; turn that off in Settings, “About PulsWatt”, where you also find “Check for updates”. From older versions, the step to 0.9.3 still goes through the Microsoft Store.
+- **The program next to the stutter.** For the longest stutters, the game report shows which program was unusually busy in that very second, and how much. If the same program appears at many of them, it also enters the recommendations. It does not prove the program caused them.
+- **Every SSD and hard drive, separately.** Temperature, activity, power and remaining life for each drive, including USB drives that report them.
+- **AI assistants on this PC (MCP).** Claude, Codex, Cursor and other programs can read the measurements if you turn this on in Settings. They can only read, and nothing is opened on the network. Settings shows which assistant read what, and when.
+- **The “Fans” preset**: fan speeds next to the temperatures, in one click. It appears by itself if the PC has fans that report their speed.
+
+**Fixed**
+- On laptops, the unusual power warning compares battery with battery and plugged in with plugged in. Before, plugging in a laptop could look like a problem.
+- The app starts even if one of its files is in use, for example by an antivirus, and no longer overwrites a file it could not read.
+- Sensors come back after the network or the PC's address changes.
+
+### Deutsch
+
+**Neu**
+- **Updates direkt in der App.** PulsWatt sucht nach neuen Versionen, meldet sie und installiert sie mit einem Klick. Es kann sie auch selbst installieren, wenn niemand am PC ist; abschalten kannst du das in den Einstellungen unter „Über PulsWatt“, wo auch „Nach Updates suchen“ steht. Von älteren Versionen geht der Schritt zu 0.9.3 noch über den Microsoft Store.
+- **Das Programm neben dem Ruckler.** Bei den längsten Rucklern zeigt der Spielbericht, welches Programm genau in dieser Sekunde ungewöhnlich aktiv war und wie stark. Taucht dasselbe Programm bei vielen auf, erscheint es auch in den Empfehlungen. Das beweist nicht, dass es sie ausgelöst hat.
+- **Jede SSD und Festplatte einzeln.** Temperatur, Aktivität, Verbrauch und Restlebensdauer jedes Laufwerks, auch bei USB-Laufwerken, die sie melden.
+- **KI-Assistenten auf diesem PC (MCP).** Claude, Codex, Cursor und andere Programme können die Messwerte lesen, wenn du es in den Einstellungen einschaltest. Sie können nur lesen, und im Netzwerk wird nichts geöffnet. Die Einstellungen zeigen, welcher Assistent was wann gelesen hat.
+- **Die Vorlage „Lüfter“**: Drehzahlen neben den Temperaturen, mit einem Klick. Sie erscheint von selbst, wenn der PC Lüfter hat, die ihre Drehzahl melden.
+
+**Behoben**
+- Bei Laptops vergleicht die Warnung vor ungewöhnlichem Verbrauch Akku mit Akku und Netzbetrieb mit Netzbetrieb. Vorher konnte ein angeschlossener Laptop wie ein Problem aussehen.
+- Die App startet auch, wenn eine ihrer Dateien belegt ist, zum Beispiel vom Virenscanner, und überschreibt keine Datei mehr, die sie nicht lesen konnte.
+- Die Sensoren kommen zurück, wenn sich das Netzwerk oder die Adresse des PCs ändert.
+
+### Română
+
+**Nou**
+- **Actualizări din aplicație.** PulsWatt caută singur versiuni noi, te anunță și le instalează dintr-un click. Le poate instala și singur, când nu e nimeni la PC; oprești asta din Setări, „Despre PulsWatt”, unde e și butonul „Caută actualizări”. De la versiunile mai vechi, trecerea la 0.9.3 se face tot din Microsoft Store.
+- **Programul de lângă sacadare.** La cele mai lungi sacadări, raportul de joc arată ce program lucra neobișnuit de mult chiar în secunda aceea și cât. Dacă același program apare la multe dintre ele, intră și în recomandări. Nu e o dovadă că el le-a provocat.
+- **Fiecare SSD și hard disk, separat.** Temperatura, activitatea, consumul și viața fiecărui disc, inclusiv la discurile USB care le raportează.
+- **Asistenți AI de pe acest PC (MCP).** Claude, Codex, Cursor și alte programe pot citi măsurătorile, dacă pornești funcția din Setări. Doar citesc și nu se deschide nimic în rețea. Setări arată ce asistent a citit și când.
+- **Presetul „Ventilatoare”**: turațiile lângă temperaturi, dintr-un click. Apare singur dacă PC-ul are ventilatoare care raportează turația.
+
+**Reparat**
+- Pe laptop, avertizarea de consum neobișnuit compară bateria cu bateria și priza cu priza. Înainte, un laptop pus la priză putea părea o problemă.
+- Aplicația pornește și dacă un fișier de-al ei e ocupat, de exemplu de antivirus, și nu îl mai suprascrie dacă nu l-a putut citi.
+- Senzorii revin și după schimbarea rețelei sau a adresei PC-ului.
+
 ## 0.9.2 beta (31.12.2026)
 
 ### English

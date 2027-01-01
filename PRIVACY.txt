@@ -1,5 +1,5 @@
 PulsWatt - Privacy policy / Politica de confidențialitate / Datenschutzerklärung
-In force from / În vigoare din / Gültig ab: 2026-12-25
+In force from / În vigoare din / Gültig ab: 2027-01-01
 
 ENGLISH
 
@@ -11,10 +11,11 @@ ENGLISH
 - Speed test: test data goes to Cloudflare.
 - Currency: if you choose euros or dollars, the app asks the National Bank of Romania for the exchange rate.
 - Ping: the address you enter receives ping packets.
+- AI assistants on this PC (MCP): off until you turn it on. Programs of your Windows account, such as Claude or Codex, can then read the measurements, but cannot change anything. The app opens nothing on the network; what an assistant reads goes to the AI service it uses, under that service's rules. Your account name and PC name are replaced.
 - Phone page: current values are shown to devices on your home network that have the secret address. This connection is not encrypted.
 As with any internet connection, those services also see your IP address.
 5. Your AI key is encrypted by Windows for your account and goes only to the provider it belongs to.
-6. Microsoft Store: Microsoft handles the installation and updates under its own privacy statement. It can give the author totals, such as installs, ratings and crash reports, without your name.
+6. Microsoft Store: Microsoft handles the installation and updates under its own privacy statement. It can give the author totals, such as installs, ratings and crash reports, without your name. After it starts and once a day, the Store version asks the Microsoft Store, through Windows, whether a newer version exists; it sends no measurements.
 7. Donations: the payment service handles your payment under its own policy. The author may see the name, email address and message you give there.
 8. Presentation page: it sets no cookies and has no visitor statistics. The hosting company receives technical data, such as your IP address, in order to deliver the page.
 9. Contact form: it is provided by Tally (Belgium, EU) and loads only after you press the button. Your message, and your email address if you want an answer, are stored there, are used only to answer you and to fix the app, and are deleted on request. To report an AI answer, the app copies it and opens the form; you decide whether to paste and send it.
@@ -31,10 +32,11 @@ ROMÂNĂ
 - Testul de viteză: datele de test merg la Cloudflare.
 - Moneda: dacă alegi euro sau dolari, aplicația cere cursul de la Banca Națională a României.
 - Ping: adresa scrisă de tine primește pachete ping.
+- Asistenții AI de pe acest PC (MCP): opriți până îi pornești tu. Programele contului tău Windows, cum ar fi Claude sau Codex, pot citi atunci măsurătorile, dar nu pot schimba nimic. Aplicația nu deschide nimic în rețea; ce citește un asistent ajunge la serviciul AI pe care îl folosește, după regulile acestuia. Numele contului și al PC-ului sunt înlocuite.
 - Pagina de telefon: valorile de acum se văd de pe dispozitivele din rețeaua ta de acasă care au adresa secretă. Legătura nu e criptată.
 Ca la orice conexiune la internet, aceste servicii văd și adresa ta IP.
 5. Cheia ta AI e criptată de Windows pentru contul tău și ajunge numai la furnizorul căruia îi aparține.
-6. Microsoft Store: instalarea și actualizările sunt făcute de Microsoft, după politica lui de confidențialitate. Microsoft îi poate da autorului totaluri, cum ar fi instalări, note și rapoarte de erori, fără numele tău.
+6. Microsoft Store: instalarea și actualizările sunt făcute de Microsoft, după politica lui de confidențialitate. Microsoft îi poate da autorului totaluri, cum ar fi instalări, note și rapoarte de erori, fără numele tău. După pornire și o dată pe zi, varianta din Store întreabă Microsoft Store, prin Windows, dacă există o versiune mai nouă; nu trimite nicio măsurătoare.
 7. Donații: plata e prelucrată de serviciul de plăți, după politica lui. Autorul poate vedea numele, adresa de email și mesajul pe care le dai acolo.
 8. Pagina de prezentare: nu pune cookie-uri și nu are statistici despre vizitatori. Firma care o găzduiește primește date tehnice, cum ar fi adresa IP, ca să îți poată trimite pagina.
 9. Formularul de contact e oferit de Tally (Belgia, UE) și se încarcă numai după ce apeși butonul. Mesajul, și adresa ta de email dacă vrei răspuns, se păstrează acolo, sunt folosite numai ca să îți răspundă și să repare aplicația și se șterg la cerere. Ca să raportezi un răspuns AI, aplicația îl copiază și deschide formularul; tu hotărăști dacă îl lipești și îl trimiți.
@@ -51,10 +53,11 @@ DEUTSCH
 - Geschwindigkeitstest: Testdaten gehen an Cloudflare.
 - Währung: Wählst du Euro oder Dollar, fragt die App den Wechselkurs bei der rumänischen Nationalbank ab.
 - Ping: Die eingetragene Adresse bekommt Ping-Pakete.
+- KI-Assistenten auf diesem PC (MCP): aus, bis du sie einschaltest. Programme deines Windows-Kontos wie Claude oder Codex können dann die Messwerte lesen, aber nichts ändern. Die App öffnet nichts im Netzwerk; was ein Assistent liest, geht nach dessen Regeln an den KI-Dienst, den er verwendet. Der Name deines Kontos und deines PCs wird ersetzt.
 - Handyseite: Aktuelle Werte sind für Geräte in deinem Heimnetz sichtbar, die die geheime Adresse haben. Diese Verbindung ist nicht verschlüsselt.
 Wie bei jeder Internetverbindung sehen diese Dienste auch deine IP-Adresse.
 5. Dein KI-Schlüssel wird von Windows für dein Konto verschlüsselt und geht nur an den Anbieter, zu dem er gehört.
-6. Microsoft Store: Installation und Updates übernimmt Microsoft nach seiner eigenen Datenschutzerklärung. Microsoft kann dem Autor Gesamtzahlen geben, etwa Installationen, Bewertungen und Absturzberichte, ohne deinen Namen.
+6. Microsoft Store: Installation und Updates übernimmt Microsoft nach seiner eigenen Datenschutzerklärung. Microsoft kann dem Autor Gesamtzahlen geben, etwa Installationen, Bewertungen und Absturzberichte, ohne deinen Namen. Nach dem Start und einmal täglich fragt die Store-Version über Windows beim Microsoft Store nach, ob es eine neuere Version gibt; Messwerte werden dabei nicht gesendet.
 7. Spenden: Der Zahlungsdienst verarbeitet deine Zahlung nach seinen eigenen Regeln. Der Autor kann den Namen, die E-Mail-Adresse und die Nachricht sehen, die du dort angibst.
 8. Präsentationsseite: Sie setzt keine Cookies und hat keine Besucherstatistik. Der Hosting-Anbieter bekommt technische Daten wie deine IP-Adresse, um die Seite auszuliefern.
 9. Kontaktformular: Es kommt von Tally (Belgien, EU) und lädt erst, wenn du den Knopf drückst. Deine Nachricht und, falls du eine Antwort möchtest, deine E-Mail-Adresse werden dort gespeichert, nur für die Antwort und zum Verbessern der App genutzt und auf Wunsch gelöscht. Um eine KI-Antwort zu melden, kopiert die App sie und öffnet das Formular; ob du sie einfügst und sendest, entscheidest du.
